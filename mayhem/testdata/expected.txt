@@ -1,0 +1,7 @@
+mov_ret 1
+add_imm 12
+rol_carry 3
+push_pop_shl 74560
+imul_imm 42
+xor_sub_neg 10
+cmp_je_taken 2

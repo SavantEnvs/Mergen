@@ -1,0 +1,9 @@
+project: savantenvs/Mergen
+target: fuzz_lifter_pe
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_lifter_pe/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lifter_pe
+    libfuzzer: true
+    timeout: 30
